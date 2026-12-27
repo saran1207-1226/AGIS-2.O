@@ -2,6 +2,7 @@ services:
   - type: web
     name: aegis-full-brain
     runtime: node
+    rootDir: aegis-deploy 7
     plan: free
     buildCommand: echo "No build needed"
     startCommand: npm start
